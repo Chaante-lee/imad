@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MealTimeSuggester</string>
+    <string name="hint_time_input">Enter time of day (e.g., Morning)</string>
+    <string name="btn_get_suggestion">Get Meal Suggestion</string>
+    <string name="btn_reset">Reset</string>
+    <string name="enter_time_of_day">Enter time of day</string>
+    <string name="get_meal_suggestion">Get Meal Suggestion</string>
+    <string name="reset">Reset</string>
+</resources>
